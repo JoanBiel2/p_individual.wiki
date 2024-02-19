@@ -1,0 +1,1 @@
+Per crear el "personal token", tenim que anar a settings (el trobarem a la part superior dreta de la pantalla quan estem a GitHub), i baixar fins a trobar el "development settings". Després li donem a la opció de "Personal acces token", després a token (classic), i ja podem generar el token
