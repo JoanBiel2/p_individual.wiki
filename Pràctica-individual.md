@@ -18,7 +18,7 @@ A part de la implementació en phaser, les parts més importants del programa, s
 
 - Rànquing: Per fer el rànquing, es guarda la informació de cada usuari, les rondes a les quals ha arribat, i el seu nom, i s'insereixen de manera ordenada en la taula de puntuacions.
 
-#Cnclusions i problemes trobats
+# Conclusions i problemes trobats
 La implementació del rànquing i la de guardar i carregar una partida, han sigut les parts més complexes del treball, ja que ha implicat molt assaig i error, i buscar bastant documentació.
 
 En conclusió, ha sigut un treballar bastant útil per aprendre ha utilitzat phaser.
